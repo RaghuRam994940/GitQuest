@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0b0f19;
+    color: #f1f5f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+#app-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #1e293b;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #38bdf8;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+#setup-panel input {
+    background-color: #1e293b;
+    border: 1px solid #475569;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+#setup-panel button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#setup-panel button:hover {
+    background-color: #0ea5e9;
+}
+
+/* Dashboard Layout Grid */
+#dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1.2fr;
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    #dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background-color: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    color: #94a3b8;
+    border-bottom: 1px solid #1e293b;
+    padding-bottom: 8px;
+}
+
+/* Character Card */
+#character-card {
+    text-align: center;
+}
+
+.avatar-placeholder {
+    font-size: 4rem;
+    background: #1f2937;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    border: 2px solid #38bdf8;
+}
+
+.stat {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+.sub-stat {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.progress-bar-container {
+    background-color: #1f2937;
+    border-radius: 10px;
+    height: 12px;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 10px;
+    border: 1px solid #334155;
+}
+
+#xp-bar {
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    height: 100%;
+    transition: width 0.4s ease;
+}
+
+/* Quests Card */
+ul {
+    list-style: none;
+}
+
+.quest-item {
+    background-color: #1f2937;
+    border-left: 4px solid #4b5563;
+    padding: 12px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quest-item.completed {
+    border-left-color: #10b981;
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+.quest-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.quest-reward {
+    font-size: 0.85rem;
+    color: #fbbf24;
+}
+
+/* Shop Card */
+.shop-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    background-color: #1f2937;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.buy-btn {
+    background-color: #fbbf24;
+    color: #0f172a;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background-color: #f59e0b;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #1e293b;
+    margin: 20px 0;
+}
+
+#inventory-list li {
+    display: inline-block;
+    background-color: #334155;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin: 4px;
+    font-size: 0.85rem;
+}

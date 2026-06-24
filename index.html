@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitQuest - Developer RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <header>
+            <h1>⚔️ GitQuest</h1>
+            <div id="setup-panel">
+                <input type="text" id="username-input" placeholder="Enter GitHub Username">
+                <button id="sync-btn">Sync Activity</button>
+            </div>
+        </header>
+
+        <main id="dashboard">
+            <section class="card" id="character-card">
+                <h2>Hero Status</h2>
+                <div class="avatar-placeholder">👤</div>
+                <h3 id="char-name">Developer Adventurer</h3>
+                <p class="stat">Level: <span id="lvl-display">1</span></p>
+                <div class="progress-bar-container">
+                    <div id="xp-bar" style="width: 0%;"></div>
+                </div>
+                <p class="sub-stat"><span id="xp-display">0 / 100</span> XP</p>
+                <p class="stat">Gold: <span id="gold-display">0</span> 🪙</p>
+            </section>
+
+            <section class="card" id="quests-card">
+                <h2>Active Daily Bounties</h2>
+                <ul id="quest-list">
+                    </ul>
+            </section>
+
+            <section class="card" id="shop-card">
+                <h2>The Armory (Shop)</h2>
+                <div class="shop-grid">
+                    <div class="shop-item" data-cost="25" data-item="Mechanical Keyboard Sword">
+                        <span>⌨️ Keyboard Sword</span>
+                        <button class="buy-btn">25 🪙</button>
+                    </div>
+                    <div class="shop-item" data-cost="50" data-item="Ergonomic Shield">
+                        <span>🛡️ Ergonomic Shield</span>
+                        <button class="buy-btn">50 🪙</button>
+                    </div>
+                    <div class="shop-item" data-cost="100" data-item="C++ Wizard Cloak">
+                        <span>🧙‍♂️ C++ Wizard Cloak</span>
+                        <button class="buy-btn">100 🪙</button>
+                    </div>
+                </div>
+                <hr>
+                <h3>Your Equipment Inventory</h3>
+                <ul id="inventory-list"></ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
